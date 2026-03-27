@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
+  <h1> Olá! Me chamo Helena, seja bem-vindo(a)! </h1>
+  <img src="https://img.shields.io/badge/-Ciência%20de%20Dados-darkgreen?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/-BSI-lightgreen?style=flat-square&logo=gnometerminal&logoColor=black"/>
+</div>
 
-<!--
-**Helenasn71/Helenasn71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 📚 Estou Atualmente no meu **1 Semestre** de BSI
+- 📌 **Contato:** [helenasimas71@gmail.com](mailto:helenasimas71@gmail.com)
+- ✨ **Pronomes:** Ela/Dela
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <h2>Meus Status GitHub!</h2>
+  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=Helenasn71&theme=tokyonight&hide_border=false" alt="Status"/>
+</div>
+
+<br> <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=egg&color=gradient&height=60&section=footer" width="100%"/>
+</div>
