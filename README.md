@@ -5,6 +5,7 @@
 </div>
 
 - 📚 Estou Atualmente no meu **1 Semestre** de BSI
+- ⚛️ Conhcimento em **Ciência dos Dados**
 - 📌 **Contato:** [helenasimas71@gmail.com](mailto:helenasimas71@gmail.com)
 - ✨ **Pronomes:** Ela/Dela
 
